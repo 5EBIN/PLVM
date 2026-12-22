@@ -37,16 +37,23 @@ Case study: Zomato (IPO July 2021).
 4. **Noise term.** Now a stated assumption (0.20), with a sensitivity table. It was previously derived from outcome-scored comparables, which is circular.
 5. **Generated text.** All printed numbers and signals are generated from results, and Buy/Trim thresholds are fixed in advance.
 
-## Results
+## Results (Kaggle run, seed 42)
 
-| Moment | v2 paper (P(intrinsic > market)) | v3 point-in-time |
-|---|---|---|
-| IPO, $7.9B | 43%, Hold | 45%, Hold |
-| +1 month, $12.8B | 1%, Trim | 72%, Buy (miss) |
-| Trough, $4.5B | 89%, Buy | 92%, Buy |
-| Post-Blinkit, $4.5B | 90%, Buy (used FY23 data) | 90%, Buy |
+| Moment | Market cap | DCF alone | PLVM EV | P(intrinsic > mkt) | PLVM signal | What happened |
+|---|---|---|---|---|---|---|
+| IPO, Jul 2021 | $7.9B | $5.1B | $7.3B | 45% | Hold | +53% day 1, later fell |
+| +1 month, Aug 2021 | $12.8B | $9.1B | $14.6B | 72% | Buy (miss) | fell to $4.5B |
+| Trough, Jul 2022 | $4.5B | $10.3B | $16.1B | 92% | Buy | recovered |
+| Post-Blinkit, Aug 2022 | $4.5B | $8.4B | $16.2B | 90% | Buy | recovered |
 
-This is one company, so the results are illustrative rather than validation. The walk-forward table in notebook 03 is where the real test happens once it's filled in.
+Engine: C++/OpenMP, 1.35x vectorised NumPy at 1e7 draws; matches NumPy within 0.02% at P50; bit-identical across thread counts.
+
+## Honest assessment
+
+- Single company, so this is a case study, not validation. Trough and Post-Blinkit are effectively one call.
+- At the only moment where DCF and PLVM disagreed (+1 month), DCF alone (implying trim) was right and PLVM (buy) was wrong. On this case the platform premium did not add value.
+- The +1 month result depends on Q1 FY22 revenue (₹844 Cr x 4), still marked VERIFY.
+- Next: walk-forward over 8–10 platform IPOs, each scored from its own prospectus, ranked against a DCF-only baseline.
 
 ## Run
 
