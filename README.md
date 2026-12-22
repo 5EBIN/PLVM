@@ -10,10 +10,16 @@ Case study: Zomato (IPO July 2021).
 
 | When | Stage |
 |---|---|
-| Jan 2026 | Started PLVM: master equation, the six P_lambda inputs and four multipliers; first tests on Apple (2013) and NVIDIA (2015) |
+| 4 Jan 2026 | First written PLVM spec: master equation, six P_lambda inputs, four multipliers; Apple (2013) illustration (`docs/history/2026-01-04_PLVM_Formula_Guide_v0.md`) |
 | May 2026 | Zomato pre-IPO case study: Monte Carlo over PLVM inputs only, MLE-calibrated priors, Bayesian H_s update, v2 write-up (notebooks 01, 02) |
 | Sep 2026 | Paused building to study the underlying maths: probability and expected value, Taylor series, compounding, mixture models, stochastic calculus (for comparison with Black–Scholes) and calibration |
 | Dec 2026 | v3: audited v2 for look-ahead bias, rebuilt the engine in C++/OpenMP, added a point-in-time walk-forward test (notebook 03) |
+
+## Repository layout
+
+- `notebooks/`: the three PLVM notebooks (v1, v2 run, v3 walk-forward) and their figures
+- `src/`: the C++/OpenMP engine (`plvm.cpp`) and the three-moment re-run script
+- `docs/history/`: early project documents, preserved unedited
 
 ## Notebooks
 
