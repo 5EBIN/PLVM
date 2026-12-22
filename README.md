@@ -41,7 +41,7 @@ Case study: Zomato (IPO July 2021).
 
 | Moment | v2 paper (P(intrinsic > market)) | v3 point-in-time |
 |---|---|---|
-| IPO, $7.9B | 43%, Hold | 46%, Hold |
+| IPO, $7.9B | 43%, Hold | 45%, Hold |
 | +1 month, $12.8B | 1%, Trim | 72%, Buy (miss) |
 | Trough, $4.5B | 89%, Buy | 92%, Buy |
 | Post-Blinkit, $4.5B | 90%, Buy (used FY23 data) | 90%, Buy |
