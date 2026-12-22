@@ -11,7 +11,7 @@ Case study: Zomato (IPO July 2021).
 | When | Stage |
 |---|---|
 | Jan 2026 | Started PLVM: master equation, the six P_lambda inputs and four multipliers; first tests on Apple (2013) and NVIDIA (2015) |
-| May 2026 | Zomato pre-IPO case study: Monte Carlo over PLVM inputs only, MLE-calibrated priors, Bayesian H_s update, SSRN v2 draft (notebooks 01, 02) |
+| May 2026 | Zomato pre-IPO case study: Monte Carlo over PLVM inputs only, MLE-calibrated priors, Bayesian H_s update, v2 write-up (notebooks 01, 02) |
 | Sep 2026 | Paused building to study the underlying maths: probability and expected value, Taylor series, compounding, mixture models, stochastic calculus (for comparison with Black–Scholes) and calibration |
 | Dec 2026 | v3: audited v2 for look-ahead bias, rebuilt the engine in C++/OpenMP, added a point-in-time walk-forward test (notebook 03) |
 
@@ -20,7 +20,7 @@ Case study: Zomato (IPO July 2021).
 | Notebook | What it is | Status |
 |---|---|---|
 | `01_PLVM_v1_original.ipynb` | First complete version, single moment plus a three-moment extension | Historical |
-| `02_PLVM_paper_v2_run.ipynb` | v1 plus the exact run behind the SSRN v2 draft; reproduces its numbers with seed 42 | Historical, known issues below |
+| `02_PLVM_paper_v2_run.ipynb` | v1 plus the exact run behind the v2 write-up; reproduces its numbers with seed 42 | Historical, known issues below |
 | `03_PLVM_v3_cpp_walkforward.ipynb` | C++/OpenMP engine, comparables and figures dated to each moment, walk-forward test | **Current** |
 
 ## What changed in v3, and why
@@ -49,3 +49,9 @@ Run on Kaggle or Colab with no internet needed; notebook 03 compiles `src/plvm.c
 ## Author
 
 Sebin Shaiju, VIT Vellore
+
+## License and citation
+
+Code and notebooks are released under the MIT License (see LICENSE).
+
+If you use or build on PLVM, please cite this repository (GitHub's "Cite this repository" button, or CITATION.cff).

@@ -1,4 +1,4 @@
-# Moment re-run used for the SSRN v2 paper (Section V.B-C, Table 3).
+# Moment re-run used for the v2 write-up (Section V.B-C, Table 3).
 # Recovered from the original chat (run_three_moments_v2.py). It was never saved into the notebook.
 import numpy as np
 np.random.seed(42)

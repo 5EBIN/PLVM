@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "PLVM: Power Law Valuation Model"
+authors:
+  - family-names: Shaiju
+    given-names: Sebin
+    affiliation: "Vellore Institute of Technology"
+version: "3.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/5EBIN/PLVM"
